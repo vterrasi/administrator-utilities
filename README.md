@@ -8,7 +8,7 @@ Un lanzador interactivo con menú (`admin_utils.sh`) que ejecuta las utilidades 
 
 | Utilidad | Qué hace |
 |---|---|
-| `util/01_mi_utilidad.sh` | Información básica para un administrador: usuario, equipo, carpeta actual, fecha y uso de disco (`df -h`). |
+| `util/01_info_basica.sh` | Información básica para un administrador: usuario, equipo, carpeta actual, fecha y uso de disco (`df -h`). |
 | `util/02_red_diagnostico.sh` | Diagnóstico de red: interfaces e IPs (`ip -br a`), rutas (`ip route`) y ping a una IP indicada por el usuario. |
 | `util/03_sistema_info.py` | Informe rápido de sistema en Python (sin librerías extra): fecha, usuario, equipo, sistema, arquitectura y espacio en disco del HOME. |
 
@@ -26,7 +26,7 @@ chmod +x admin_utils.sh util/*.sh
 Cada utilidad puede ejecutarse también por separado:
 
 ```bash
-bash util/01_mi_utilidad.sh
+bash util/01_info_basica.sh
 bash util/02_red_diagnostico.sh
 python3 util/03_sistema_info.py
 ```
