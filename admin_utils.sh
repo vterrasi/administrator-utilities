@@ -32,7 +32,7 @@ header() {
 
 show_menu() {
   echo "Elige una opción:"
-  echo " 1) Mi utilidad (obligatoria)"
+  echo " 1) Información básica"
   echo " 2) Diagnóstico de red (ejemplo)"
   echo " 3) Informe rápido de sistema (Python simple)"
   echo " 4) Ver utilidades instaladas en /util"
@@ -67,7 +67,7 @@ while true; do
   show_menu
   read -r -p "Opción: " opt
   case "$opt" in
-    1) header; run_script "$UTIL_DIR/01_mi_utilidad.sh"; pause ;;
+    1) header; run_script "$UTIL_DIR/01_info_basica.sh"; pause ;;
     2) header; run_script "$UTIL_DIR/02_red_diagnostico.sh"; pause ;;
     3) header; run_script "$UTIL_DIR/03_sistema_info.py"; pause ;;
     4) header; list_utils; pause ;;
