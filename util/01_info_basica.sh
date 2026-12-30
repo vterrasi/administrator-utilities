@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================
-# 01_mi_utilidad.sh
+# 01_info_basica.sh
 # Utilidad obligatoria (personaliza esto)
 #
 # Qué hace:
@@ -11,7 +11,7 @@
 # ============================================================
 
 echo "-----------------------------------------------"
-echo "MI UTILIDAD (OBLIGATORIA)"
+echo "INFORMACIÓN BÁSICA"
 echo "-----------------------------------------------"
 
 echo "Usuario actual: $(whoami)"
